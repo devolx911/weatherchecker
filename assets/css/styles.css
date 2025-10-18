@@ -1,0 +1,90 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+html{
+    font-size: 62.5%;
+}
+body{
+    display: flex;
+    justify-content: center;
+}
+.container{
+    max-width: 600px;
+    margin-top: 4rem;
+    background-color: #fafafa;
+    padding: 2rem;
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    border-radius: 3px;
+}
+.container>h2{
+    margin-bottom: 4rem;
+    font-size: 3rem;
+}
+.field-wrapper{
+    width: 90%;
+
+    input{
+        width: 70%;
+    }
+}
+input,button{
+    outline: none;
+    border: none;
+    height: 3rem;
+    padding: 0.5rem ;
+}
+#get-weather-info{
+    width: 30%;
+    background-color: #2929f0;
+    border-radius: 3px;
+    padding: 0.7rem 1rem;
+    color: #fff;
+}
+.icon{
+    margin-top: 2rem;
+}
+.temperature>h2{
+    font-size: 2.8rem;
+    margin: 2rem auto;
+}
+.weather-status>p{
+    margin: 1rem auto;
+    font-size: 1.8rem;
+}
+.weather-review{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    text-align: center;
+    flex-wrap: wrap;
+}
+.review{
+    background-color: #eee;
+    width: 120px;
+    height: 60px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 3px;
+
+    p{
+        font-size: 1.7rem;
+        padding: 1rem;
+    }
+}
+@media (max-width: 30rem) {
+    /*  */
+    html{
+        font-size: 56.25%;
+    }
+    .container {
+    max-width: 400px;
+    width: 90%;
+}
+}
