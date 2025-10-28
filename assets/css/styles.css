@@ -13,6 +13,7 @@ body{
 }
 .container{
     max-width: 600px;
+    width: 100%;
     margin-top: 4rem;
     background-color: #fafafa;
     padding: 2rem;
@@ -25,9 +26,9 @@ body{
     font-size: 3rem;
 }
 .field-wrapper{
-    width: 90%;
+    width: 100%;
 
-    input{
+    #city-input{
         width: 70%;
     }
 }
@@ -36,9 +37,9 @@ input,button{
     border: none;
     height: 3rem;
     padding: 0.5rem ;
+    cursor: pointer;
 }
 #get-weather-info{
-    width: 30%;
     background-color: #2929f0;
     border-radius: 3px;
     padding: 0.7rem 1rem;
